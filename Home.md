@@ -1,6 +1,6 @@
 # Arduino Robot
 
-The key document is 
+The key document is SensorShield Wiring.xlsx.  It can be found in [BLOB/Excel directory](https://github.com/OliviliK/Arduino-Robot/tree/master/BLOB/Excel)
 
 ## LED&KEY Panel
 
